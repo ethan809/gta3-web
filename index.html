@@ -39,6 +39,7 @@
     game.title = "GTA 3 on WasmArcade";
     game.allow = "autoplay; fullscreen; gamepad";
     game.allowFullscreen = true;
+    game.setAttribute("sandbox", "allow-scripts allow-same-origin allow-pointer-lock allow-forms");
     login.replaceWith(game);
     game.focus();
   });
